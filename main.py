@@ -13,6 +13,8 @@ from users.routes import router as users_router
 from members.routes import router as members_router
 from activity.routes import router as activity_router
 from dashboard.routes import router as dashboard_router
+import utils.transport
+import utils.session
 # =========================
 # CREATE DATABASE TABLES
 # =========================
